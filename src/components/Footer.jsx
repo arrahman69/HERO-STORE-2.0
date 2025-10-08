@@ -36,11 +36,12 @@ const Footer = () => {
           </div>
 
           <div className="flex flex-col items-center md:items-end gap-3">
-            <h4 className="font-semibold text-gray-900">Follow Us</h4>
+            <h4 className="font-semibold text-gray-900">Support us</h4>
             <a
-              href="https://github.com/"
+              href="https://github.com/arrahman69"
               target="_blank"
-              className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-md text-white shadow hover:opacity-90 transition"
+              className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r 
+              from-cyan-500 to-purple-500 rounded-md text-white shadow hover:opacity-90 transition-transform duration-500 hover:scale-105"
             >
               <Github size={20} /> Contribute
             </a>
@@ -49,7 +50,8 @@ const Footer = () => {
 
         <div className="border-t border-gray-200 mt-8 pt-6 text-center text-gray-500 text-sm">
           © {new Date().getFullYear()} HERO.IO — All Rights Reserved.
-          <p className="text-gray-500 text-sm">Developed By <a href="https://amdadislam-01.netlify.app/">Amdad Islam</a></p>
+          <p className="text-gray-500 text-sm">Developed By <a href="https://arrahman69.github.io/my-protflio-website/"></a>
+ᴀʙᴅᴜʀ <span className="font-extrabold text-cyan-500">ʀᴀʜᴍᴀɴ</span></p>
         </div>
       </div>
     </footer>

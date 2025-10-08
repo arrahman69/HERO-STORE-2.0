@@ -12,7 +12,7 @@ const Hero = () => {
           {/* Title */}
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-snug">
             We Build <br />
-            <span className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-cyan-500 to-purple-500 bg-clip-text text-transparent">
               Productive
             </span>{" "}
             Apps
@@ -27,9 +27,9 @@ const Hero = () => {
           </p>
 
           {/* Store Buttons */}
-          <div className="flex items-center gap-4 mt-6 justify-center">
+          <div className="flex items-center gap-4 mt-6 justify-center ">
             <a href="https://play.google.com/store/games?hl=en">
-              <button className="flex items-center gap-2 border border-gray-300 rounded-md px-4 py-2 shadow-sm hover:bg-gray-50 transition cursor-pointer">
+              <button className="flex items-center gap-2 border border-gray-300 rounded-md px-4 py-2 shadow-sm hover:bg-gray-50 cursor-pointer transition-transform duration-500 hover:scale-105">
                 <img src={play} alt="Google Play" className="h-4 md:h-10" />{" "}
                 <span className="text-md md:text-xl font-semibold">
                   Google Play
@@ -37,7 +37,7 @@ const Hero = () => {
               </button>
             </a>
             <a href="https://www.apple.com/app-store/">
-              <button className="flex items-center gap-2 border border-gray-300 rounded-md px-4 py-2 shadow-sm hover:bg-gray-50 transition cursor-pointer">
+              <button className="flex items-center gap-2 border border-gray-300 rounded-md px-4 py-2 shadow-sm hover:bg-gray-50  cursor-pointer transition-transform duration-500 hover:scale-105">
                 <img src={app} alt="App Store" className="h-4 md:h-10" />{" "}
                 <span className="text-md md:text-xl font-semibold">
                   App Store

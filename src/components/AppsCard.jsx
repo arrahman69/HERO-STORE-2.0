@@ -5,7 +5,7 @@ import { Link } from "react-router";
 
 const AppsCard = ({ item }) => {
   return (
-    <Link to={`/app/${item.id}`} className="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-xl transition-shadow duration-300">
+    <Link to={`/app/${item.id}`} className="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-xl transition-transform duration-500 hover:scale-105">
       {/* App Image */}
       <div className="w-full h-60 rounded-xl p-2">
         {item.image && (

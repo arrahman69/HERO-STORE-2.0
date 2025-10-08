@@ -137,7 +137,7 @@ const AppsDetails = () => {
             className={`mt-6 px-6 py-3 rounded-lg transition-all duration-300 font-medium w-full sm:w-auto cursor-pointer ${
               isInstalled
                 ? "bg-emerald-400 cursor-not-allowed text-white"
-                : "bg-emerald-500 hover:bg-emerald-600 text-white"
+                : "bg-emerald-500 hover:bg-emerald-600 text-white transition-transform duration-500 hover:scale-95 "
             }`}
           >
             {isInstalled ? "Installed" : `Install Now (${app.size} MB)`}

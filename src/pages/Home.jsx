@@ -23,7 +23,7 @@ const Home = () => {
       <Stats />
       <div className="max-w-7xl mx-auto px-4 md:px-10  mt-10 md:mt-20">
         <div className="text-center">
-          <h1 className="text-5xl font-bold text-center mb-3">Trending Apps</h1>
+          <h1 className="text-5xl font-bold text-center mb-3"><span className=" bg-gradient-to-r from-cyan-500 to-purple-500 bg-clip-text text-transparent">Trending </span> Apps</h1>
           <p className="mb-8 text-gray-600">
             Explore All Trending Apps on the Market developed by us
           </p>
@@ -38,7 +38,7 @@ const Home = () => {
         <div className="mt-10 flex justify-center items-center">
           <Link
             to={"/apps"}
-            className="px-4 py-2 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white rounded-lg transition cursor-pointer mb-6"
+            className="px-6 py-2 bg-gradient-to-r from-cyan-500 to-purple-400 text-white rounded-lg cursor-pointer mb-6 transition-transform duration-500 hover:scale-105"
           >
             Show All
           </Link>

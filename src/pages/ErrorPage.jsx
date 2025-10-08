@@ -11,13 +11,9 @@ const ErrorPage = () => {
         className="w-64 md:w-80 mb-6 drop-shadow-lg"
       />
 
-      <h1 className="text-6xl md:text-8xl font-extrabold 
-                     bg-gradient-to-r from-[#632EE3] to-[#9F62F2] 
-                     bg-clip-text text-transparent drop-shadow-md">
-        404
-      </h1>
+      
       <h2 className="text-2xl md:text-3xl font-semibold 
-                     bg-gradient-to-r from-[#632EE3] to-[#9F62F2] 
+                     bg-gradient-to-r from-cyan-500 to-purple-400
                      bg-clip-text text-transparent mt-2">
         Page Not Found
       </h2>
@@ -29,9 +25,9 @@ const ErrorPage = () => {
 
       <Link
         to="/"
-        className="group flex items-center gap-2 bg-gradient-to-r from-[#632EE3] to-[#9F62F2]  text-white 
+        className="group flex items-center gap-2 bg-gradient-to-r from-cyan-400 to-purple-400  text-white 
                    px-8 py-3 rounded-full mt-8 font-medium text-lg shadow-md 
-                   active:scale-95 transition-all duration-300"
+                   active:scale-95 transition-all -transform duration-500 hover:scale-105"
       >
         Back to Home
         <svg

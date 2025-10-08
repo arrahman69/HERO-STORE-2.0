@@ -11,7 +11,7 @@ const Navbar = () => {
         className={({ isActive }) =>
           isActive
             ? "text-[#632EE3] font-semibold border-b-2 border-[#632EE3] px-4 py-2"
-            : "text-gray-700 font-work hover:text-[#632EE3] px-4 py-2 transition"
+            : "text-gray-700 font-work hover:text-[#632EE3] px-4 py-2 transition-transform duration-500 hover:scale-105"
         }
       >
         Home
@@ -21,7 +21,7 @@ const Navbar = () => {
         className={({ isActive }) =>
           isActive
             ? "text-[#632EE3] font-semibold border-b-2 border-[#632EE3] px-4 py-2"
-            : "text-gray-700 font-work hover:text-[#632EE3] px-4 py-2 transition"
+            : "text-gray-700 font-work hover:text-[#632EE3] px-4 py-2 transition-transform duration-500 hover:scale-105"
         }
       >
         Apps
@@ -31,7 +31,7 @@ const Navbar = () => {
         className={({ isActive }) =>
           isActive
             ? "text-[#632EE3] font-semibold border-b-2 border-[#632EE3] px-4 py-2"
-            : "text-gray-700 font-work hover:text-[#632EE3] px-4 py-2 transition"
+            : "text-gray-700 font-work hover:text-[#632EE3] px-4 py-2  transition-transform duration-500 hover:scale-105"
         }
       >
         Installation
@@ -66,7 +66,7 @@ const Navbar = () => {
             >
               {links}
               <div className="mt-3 flex flex-col gap-2">
-                <a href="https://github.com/amdadislam01" className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-md text-white">
+                <a href="https://github.com/arrahman69" className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-cyan-400 to-purple-400 rounded-md text-white transition-transform duration-500 hover:scale-95">
                   <span>
                     <Github />
                   </span>{" "}
@@ -78,7 +78,7 @@ const Navbar = () => {
 
           <Link to={'/'} className="flex items-center gap-2">
             <img src={logo} alt="logo" className="w-8 h-8" />
-            <span className="font-work text-2xl font-bold text-[#632EE3]">
+            <span className="font-work text-2xl font-bold text-[#6f01ecf1]">
               HERO.<span className="text-[#632EE3]">IO</span>
             </span>
           </Link>
@@ -90,7 +90,7 @@ const Navbar = () => {
         </div>
 
         <div className="navbar-end gap-4 hidden sm:flex">
-          <a  href="https://github.com/amdadislam01" className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] rounded-md text-white">
+          <a  href="https://github.com/arrahman69" className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-cyan-500 to-purple-400 rounded-md text-white transition-transform duration-500 hover:scale-105">
             <span>
               <Github />
             </span>{" "}
