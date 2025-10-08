@@ -118,7 +118,7 @@ const Installed = () => {
               {/* Uninstall  */}
               <button
                 onClick={() => handleUninstall(item.id)}
-                className="bg-emerald-500 hover:bg-emerald-600 text-white text-sm px-4 py-2 rounded-lg  cursor-pointer transition-transform duration-500 hover:scale-105"
+                className="bg-emerald-500 hover:bg-emerald-600 text-white text-sm px-4 py-2 rounded-lg  cursor-pointer transition-transform duration-500 hover:scale-104"
               >
                 Uninstall
               </button>
