@@ -3,6 +3,8 @@ import download from "../assets/icon-downloads.png";
 import rating from "../assets/icon-ratings.png";
 import Swal from "sweetalert2";
 import withReactContent from "sweetalert2-react-content";
+import { toast } from "react-toastify";
+
 
 const MySwal = withReactContent(Swal);
 
@@ -17,7 +19,7 @@ const Installed = () => {
 
   const handleUninstall = (id) => {
     const appToRemove = installedApps.find((item) => item.id === id);
-
+  toast.warning('uninstall')
     Swal.fire({
       title: `Uninstall ${appToRemove?.title}?`,
       text: "This action cannot be undone!",
@@ -33,13 +35,7 @@ const Installed = () => {
         setInstalledApps(updated);
         localStorage.setItem("installedApps", JSON.stringify(updated));
 
-        Swal.fire({
-          title: "Uninstalled!",
-          text: `${appToRemove?.title} has been successfully removed.`,
-          icon: "success",
-          timer: 2000,
-          timerProgressBar: true,
-        });
+    
       }
     });
   };

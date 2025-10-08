@@ -42,7 +42,7 @@ const Apps = () => {
     <div className="bg-[#f5f5f5] min-h-screen mt-10">
       <div className="max-w-7xl mx-auto px-4 md:px-10 py-10 md:py-20">
         <div className="text-center mb-10">
-          <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-800">
+          <h1 className="text-3xl md:text-4xl font-bold mb-2 bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent ">
             Our All Applications
           </h1>
           <p className="text-gray-500 text-sm md:text-base">

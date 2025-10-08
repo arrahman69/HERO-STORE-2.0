@@ -14,11 +14,8 @@ import {
   ResponsiveContainer,
   CartesianGrid,
 } from "recharts";
+import { toast } from "react-toastify";
 
-import Swal from "sweetalert2";
-import withReactContent from "sweetalert2-react-content";
-
-const MySwal = withReactContent(Swal);
 
 const AppsDetails = () => {
   const { id } = useParams();
@@ -49,17 +46,8 @@ const AppsDetails = () => {
       const updated = [...installedApps, app];
       setInstalledApps(updated);
       localStorage.setItem("installedApps", JSON.stringify(updated));
-
-      Swal.fire({
-        title: "Installed!",
-        text: `${app.title} has been successfully installed.`,
-        icon: "success",
-        confirmButtonText: "OK",
-        timer: 2000,
-        timerProgressBar: true,
-        showClass: { popup: "animate__animated animate__fadeInDown" },
-        hideClass: { popup: "animate__animated animate__fadeOutUp" },
-      });
+toast.success('success')
+     
     }
   };
 
