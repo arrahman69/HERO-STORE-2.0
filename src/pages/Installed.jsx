@@ -1,12 +1,8 @@
 import React, { useState, useEffect } from "react";
 import download from "../assets/icon-downloads.png";
 import rating from "../assets/icon-ratings.png";
-import Swal from "sweetalert2";
-import withReactContent from "sweetalert2-react-content";
+
 import { toast } from "react-toastify";
-
-
-const MySwal = withReactContent(Swal);
 
 const Installed = () => {
   const [installedApps, setInstalledApps] = useState([]);
@@ -18,27 +14,14 @@ const Installed = () => {
   }, []);
 
   const handleUninstall = (id) => {
-    const appToRemove = installedApps.find((item) => item.id === id);
-  toast.warning('uninstall')
-    Swal.fire({
-      title: `Uninstall ${appToRemove?.title}?`,
-      text: "This action cannot be undone!",
-      icon: "warning",
-      showCancelButton: true,
-      confirmButtonColor: "#d33",
-      cancelButtonColor: "#3085d6",
-      confirmButtonText: "Yes, uninstall it!",
-      cancelButtonText: "Cancel",
-    }).then((result) => {
-      if (result.isConfirmed) {
-        const updated = installedApps.filter((item) => item.id !== id);
-        setInstalledApps(updated);
-        localStorage.setItem("installedApps", JSON.stringify(updated));
+  const appToRemove = installedApps.find((item) => item.id === id);
+  toast.warning(`Uninstalled ${appToRemove?.title}`);
+  
+  const updated = installedApps.filter((item) => item.id !== id);
+  setInstalledApps(updated);
+  localStorage.setItem("installedApps", JSON.stringify(updated));
+};
 
-    
-      }
-    });
-  };
 
   const sortedApps = [...installedApps].sort((a, b) => {
     if (sortOption === "low") {
@@ -53,7 +36,10 @@ const Installed = () => {
     <div className="min-h-screen bg-[#f5f5f5] py-10 px-4 md:px-8 mt-10 md:mt-16">
       <div className="text-center mb-10">
         <h1 className="text-3xl md:text-5xl font-bold text-gray-900 mt-5">
-            <span className="bg-gradient-to-r from-cyan-500 to-purple-500 bg-clip-text text-transparent"> Your Installed Apps</span> 
+          <span className="bg-gradient-to-r from-cyan-500 to-purple-500 bg-clip-text text-transparent">
+            {" "}
+            Your Installed Apps
+          </span>
         </h1>
         <p className="text-gray-500 text-sm md:text-xl mt-3">
           Explore All Trending Apps on the Market developed by us
@@ -70,10 +56,10 @@ const Installed = () => {
             <select
               value={sortOption}
               onChange={(e) => setSortOption(e.target.value)}
-              className="border border-gray-300 rounded-lg px-3 py-2  text-gray-700 text-sm focus:outline-none cursor-pointer"
+              className="border border-gray-300 rounded-lg px-3 py-2 text-gray-700 text-sm focus:outline-none cursor-pointer hover:transition-transform duration-500 hover:scale-105 "
             >
-              <option value="">Sort By Size</option>
-              <option value="low">Low To High</option>
+              <option  value="">Sort By download</option>
+              <option  value="low">Low To High</option>
               <option value="high">High To Low</option>
             </select>
           </div>
@@ -114,7 +100,7 @@ const Installed = () => {
               {/* Uninstall  */}
               <button
                 onClick={() => handleUninstall(item.id)}
-                className="bg-emerald-500 hover:bg-emerald-600 text-white text-sm px-4 py-2 rounded-lg  cursor-pointer transition-transform duration-500 hover:scale-104"
+                className="bg-gradient-to-r from-cyan-500 to-purple-500 hover:bg-emerald-600 text-white text-sm px-4 py-2 rounded-lg  cursor-pointer transition-transform duration-500 hover:scale-104"
               >
                 Uninstall
               </button>

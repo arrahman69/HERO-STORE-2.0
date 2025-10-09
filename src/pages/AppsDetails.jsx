@@ -124,7 +124,7 @@ toast.success('success')
             disabled={isInstalled}
             className={`mt-6 px-6 py-3 rounded-lg transition-all duration-300 font-medium w-full sm:w-auto cursor-pointer ${
               isInstalled
-                ? "bg-emerald-400 cursor-not-allowed text-white"
+                ? "bg-gradient-to-r from-cyan-500 to-purple-500  cursor-not-allowed text-white"
                 : "bg-emerald-500 hover:bg-emerald-600 text-white transition-transform duration-500 hover:scale-95 "
             }`}
           >
